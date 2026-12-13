@@ -27,7 +27,7 @@
     },
     {
       titel: "Fåglarna i kylan",
-      text: "Småfåglarna har det tufft nu. Jag brukar hänga ut en talgboll i granen hemma hos mig. Då kommer dom och säger hej.",
+      text: "Småfåglarna har det tufft nu. Jag brukar hänga ut en talgboll i granen hemma hos mig. Då kommer de och säger hej.",
       uppdrag: "Dagens uppdrag: rita en fågel som sitter i en buske och huttrar."
     },
     {
